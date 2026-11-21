@@ -1,11 +1,11 @@
 <div align="center">
 
-![Profile visitors](https://komarev.com/ghpvc/?username=dirtyfilth&label=freaks&color=yellow&style=flat-square)
+![Profile visitors](https://komarev.com/ghpvc/?username=dirtyfilth&label=sliceclub&color=blue&style=flat-square)
 
 </div>
 
 <p align="center">
-  <img src="https://files.catbox.moe/3lg9zk.png" alt="awwh"/>
+  <img src="https://files.catbox.moe/oha8hi.jpeg" alt="me af"/>
 </p>
 
 <p align="center">
@@ -15,5 +15,5 @@
 
 [𝐑𝖾𐓣𝗍𝗋𝗒](https://rentry.co/dirtyfilth) [𝐀𝗍α](https://alwayssunnyinphilly.atabook.org/)
 <p align="center">
-No1 Phillip Carlyle pony !
+No1 Ryan Micho fan !
 </p>
