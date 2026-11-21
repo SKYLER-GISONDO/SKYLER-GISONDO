@@ -1,6 +1,6 @@
 <div align="center">
 
-![Profile visitors](https://komarev.com/ghpvc/?username=DECAYING-CLOWN&label=freaks&color=yellow&style=flat-square)
+![Profile visitors](https://komarev.com/ghpvc/?username=dirtyfilth&label=freaks&color=yellow&style=flat-square)
 
 </div>
 
@@ -13,7 +13,7 @@
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31rcdkxxu72dgifgd3ilf5lwhlbi&cover_image=true&theme=novatorem&show_offline=true&background_color=5c0701&interchange=false&profanity=false&hide_remaster=false&bar_color=da5100&bar_color_cover=false">
 <div align="center">
 
-[𝐑𝖾𐓣𝗍𝗋𝗒](https://rentry.co/bet0nit) [𝐀𝗍α](https://alwayssunnyinphilly.atabook.org/)
+[𝐑𝖾𐓣𝗍𝗋𝗒](https://rentry.co/dirtyfilth) [𝐀𝗍α](https://alwayssunnyinphilly.atabook.org/)
 <p align="center">
 No1 Phillip Carlyle pony !
 </p>
