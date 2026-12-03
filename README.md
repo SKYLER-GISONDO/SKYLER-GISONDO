@@ -1,11 +1,11 @@
 <div align="center">
 
-![Profile visitors](https://komarev.com/ghpvc/?username=dirtyfilth&label=5_stars&color=red&style=flat-square)
+![Profile visitors](https://komarev.com/ghpvc/?username=dirtyfilth&label=5_stars&color=blue&style=flat-square)
 
 </div>
 
 <p align="center">
-  <img src="https://files.catbox.moe/um7bvq.gif" alt="cover eyes"/>
+  <img src="https://files.catbox.moe/6mc92p.gif" alt="Prime time"/>
 </p>
 
 <p align="center">
