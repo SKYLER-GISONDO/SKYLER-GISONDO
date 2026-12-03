@@ -15,5 +15,5 @@
 
 [𝐑𝖾𐓣𝗍𝗋𝗒](https://rentry.co/dirtyfilth) [𝐀𝗍α](https://alwayssunnyinphilly.atabook.org/)
 <p align="center">
-No1 franklin & edward cullen fan !
+No1 edward cullen fan !
 </p>
