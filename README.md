@@ -5,7 +5,7 @@
 </div>
 
 <p align="center">
-  <img src="https://files.catbox.moe/4fm8d4.jpeg" alt="aww dan"/>
+  <img src="https://files.catbox.moe/dpc0y7.jpeg" alt="aww dan"/>
 </p>
 
 <p align="center">
