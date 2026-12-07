@@ -1,6 +1,6 @@
 <div align="center">
 
-![Profile visitors](https://komarev.com/ghpvc/?username=dirtyfilth&label=5_stars&color=blue&style=flat-square)
+![Profile visitors](https://komarev.com/ghpvc/?username=dirtyfilth&label=D_E_C_O_Y_S&color=red&style=flat-square)
 
 </div>
 
